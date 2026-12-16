@@ -1,73 +1,36 @@
+# Alex Benavente
 
-<h1>
-  <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Welcome! 
-  </div>
-</h1>
+**Senior Cloud Engineer · AWS & Azure · Kubernetes · Terraform**  
+[LinkedIn](https://www.linkedin.com/in/alex-benavente/) · [Public repositories](https://github.com/AlexBenavente?tab=repositories)
 
-<!--
-**AlexBenavente/AlexBenavente** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build cloud infrastructure and deployment pipelines. Before I worked in cloud engineering, I was a CG artist and production coordinator on *Injustice 2* and supported render farms at Chapman University and Academy of Art University. I’ve been on both sides of a stalled render queue.
 
-Here are some ideas to get you started:
+I’m especially interested in the infrastructure behind AI tools, game development, and animation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="480" height="360"/>
-</div>
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/alex-benavente-871010119/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  
-</div>
+## Engineering work
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- **Cloud platforms** — At Builders FirstSource, I use Terraform to provision multi-region Azure infrastructure, including Azure AI Foundry projects. At Cloudreach, I built infrastructure on AWS, Azure, and GCP.
+- **Application delivery** — I write Azure DevOps YAML pipelines for Terraform and application deployments. I support microservices on Azure Kubernetes Service, automate namespace provisioning, enforce access policies with Kyverno, and manage deployments with Argo CD.
+- **Network integration** — I led cloud integration for multiple acquisitions, connecting networks during the transition and migrating workloads into a shared hub-and-spoke network with consistent access and backup policies.
 
-<h2>🧑‍💻 About Me</h2>
-I am a Cloud Systems Developer<br />
-and Technical Operations Specialist.
-            
-<p align="right">
-<img src="https://github.com/AlexBenavente/Images/blob/main/debug.jpg" width="389" height="169"/>
+## Selected projects
 
-                                                                        
-<h2>☁️ Cloud Platforms</h2>
-<p align="left">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" alt="aws" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/azure/azure.png" alt="azure" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="googlecloud" width="50" height="50" />
+| Repository | What I built |
+| --- | --- |
+| [AWS logging stack](https://github.com/AlexBenavente/aws-terraform-ansible-elk) | Terraform provisions the AWS resources. Ansible installs and configures Elasticsearch, Logstash, and Kibana. |
+| [Jenkins CI/CD pipeline](https://github.com/AlexBenavente/jenkins-ansible-k8s-pipeline) | A Jenkins pipeline that connects Maven builds with Docker packaging and Kubernetes deployment using Ansible. |
+| [GitOps with Flux](https://github.com/AlexBenavente/gitops-flux-dive) | GitHub Actions builds and publishes a Python app’s container image. Flux reconciles the Kubernetes deployment with Git. |
 
+## Field notes from my personal AWS lab
 
-<h2>:hammer_and_wrench: Languages and Tools</h2>
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="go" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="terraform" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-plain-wordmark.svg" alt="ansible" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="ansible" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="Kubernetes" width="50" height="50" />
-  
----
-  
-<h1><img src = "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWJiYzJhNjM4ZDVhZGQ3MzA4MzZjODQ5YTgwOGNkMDYwYTk2ZTBkZSZjdD1z/UVG0BN8TOMKkPOJS6e/giphy.gif" width = 32px> Projects</h1>
+### What happens when a render worker disappears?
 
-<a href="https://github.com/AlexBenavente/gitops-flux-dive">
-  <img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin?username=AlexBenavente&repo=gitops-flux-dive&theme=buefy" />
-<a href="https://github.com/AlexBenavente/jenkins-ansible-k8s-pipeline">
-  <img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin?username=AlexBenavente&repo=jenkins-ansible-k8s-pipeline&theme=buefy" />  
-<a href="https://github.com/AlexBenavente/aws-terraform-ansible-elk">
-  <img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin?username=AlexBenavente&repo=aws-terraform-ansible-elk&theme=buefy" />  
-<a href="https://github.com/AlexBenavente/health-checks">
-  <img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin?username=AlexBenavente&repo=health-checks&theme=buefy" /> 
-  </a>
+I stopped an AWS Deadline Cloud worker agent during a 40-frame Blender job. It took about **5 minutes and 12 seconds** for the service to detect the failure and requeue the stranded work. Meanwhile, Blender kept running. Two frames rendered twice.
+
+The retries were harmless in this test because each frame had a fixed output path. That’s the detail I’d check first when reviewing a render pipeline for safe recovery.
+
+### How do you test a GPU alert?
+
+I connected NVIDIA DCGM Exporter to Prometheus and Grafana. To test the idle GPU alert, I held a GPU allocation below 5% utilization for 30 minutes. To test the temperature alert, I temporarily lowered the threshold, then restored it. I verified that both alerts fired.
+
+**AWS certifications earned** · Solutions Architect · Developer · SysOps Administrator · Security
