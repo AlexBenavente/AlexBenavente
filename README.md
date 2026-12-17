@@ -14,6 +14,7 @@ I started out in games, animation, and visual effects, working in CG art, produc
 
 ## Selected projects
 
+- [AWS render and GPU lab](https://github.com/AlexBenavente/aws-render-lab) — My personal lab for AWS Deadline Cloud worker recovery, GPU monitoring on Kubernetes and Python tools that check which shot revision an artist approved.
 - [Cloud logging](https://github.com/AlexBenavente/aws-terraform-ansible-elk) — Provisioning and configuring a centralized logging stack on AWS with Terraform and Ansible.
 - [CI/CD automation](https://github.com/AlexBenavente/jenkins-ansible-k8s-pipeline) — Automating builds, packaging, and Kubernetes deployments with Jenkins.
 - [GitOps with Flux](https://github.com/AlexBenavente/gitops-flux-dive) — Keeping Kubernetes deployments in sync with configuration stored in Git.
